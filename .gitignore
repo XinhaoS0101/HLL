@@ -1,0 +1,43 @@
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+
+# Local configuration and credentials
+config.yaml
+auth.json
+.env
+.env.*
+!.env.example
+
+# Local environments
+.venv/
+venv/
+env/
+env.txt
+
+# Runtime artifacts
+temp/
+screenshot/
+judgement/
+files/
+eval_outputs/
+outputs/
+logs/
+*.log
+*.tmp
+AppAgent/tasks/
+AppAgent/apps/
+AppAgent/logs/
+
+# Binary/build artifacts
+*.apk
+build/
+dist/
+*.egg-info/
+
+# Test and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

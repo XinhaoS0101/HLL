@@ -1,0 +1,42 @@
+# Copy this file to config.yaml and fill in local paths or credentials.
+
+env:
+  adb_path: "/path/to/android-sdk/platform-tools/adb"
+  API_url: "https://api.openai.com/v1"
+  token: ""
+  caption_call_method: "api"
+  caption_model: "gpt-4o"
+  reflect_model: "gpt-4o"
+  judge_model: "gpt-4o"
+  qwen_api_key: ""
+  add_info: 'If you want to tap an icon of an app, use the action "Open app". If you want to exit an app, use the action "Home"'
+  reflection_switch: false
+  memory_switch: true
+  reasoning_switch: false
+  device: "cuda"
+  temp_dir: "temp"
+  screenshot_dir: "screenshot"
+  file_dir: "./files"
+  seed: 1234
+
+runtime:
+  output_dir: null
+  thinking_output_path: null
+  judgement_dir: "judgement"
+
+captcha:
+  unsplash:
+    # Optional. If empty, HLL uses generated fallback images or local image dirs.
+    access_key: ""
+
+inference:
+  mode: "local"
+  remote_api_url: null
+  remote_api_key: null
+  remote_model: null
+  remote_temperature: null
+  remote_top_p: null
+  remote_extra_params: {}
+  remote_timeout: 120.0
+  remote_basic_user: null
+  remote_basic_password: null
